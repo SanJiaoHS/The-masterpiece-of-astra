@@ -1,0 +1,8 @@
+Finite proof: ordinary=4656, reserved=1023; upper limits 1 and 0 verified.
+Ordinary excess 1 (P,R): [(2, 2), (4, 4), (6, 6)]
+Reserved excess 0 (P,H,T,R) at minimum T: [(1, 0, 2, 3), (1, 0, 2, 4), (2, 0, 4, 6)]
+Auxiliary: direct reserved-pair counts agree on 7700 rectangles.
+Auxiliary: arithmetic gap cases: [(2, 4, 2), (2, 6, 4)]
+Auxiliary: 60925 candidate non-AP members checked, gap types [(4, 2), (6, 4)].
+Auxiliary: the 10-member, 7-point obstruction passes all 22 columns.
+PASS
