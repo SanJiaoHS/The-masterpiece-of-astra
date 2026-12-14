@@ -1,0 +1,6 @@
+Ordinary rectangles: 5559 positive (P,R,excess): [(2, 2, 1), (4, 4, 1), (6, 6, 1)]
+Interval rectangles: 187456 positive (P,R,H,excess): [(2, 2, 0, 1), (2, 4, 1, 1)]
+Auxiliary non-AP sets: 51733 mixed-only cut cases: 1273
+Auxiliary slot-by-slot rectangle checks: 1179
+Scope witness N=25, c=7, L=2: members 119 avoiders 72 maximum intersection 17 upper bound 304 B(25) 307
+PASS
