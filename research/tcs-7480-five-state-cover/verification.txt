@@ -1,0 +1,3 @@
+trees=125 forests=110 entries=2002
+orders=30240 direct=8662 nodes=537802 leaves=284021 depth=15 largest_abs_entry=3589920
+PASS: P >= 0 on the nonnegative orthant.

@@ -1,0 +1,3 @@
+simple_connected=728 equality_cases=1
+weighted_connected=32 with_holding=760
+PASS: rational finite examples only; run verify.cpp for the sign proof.
